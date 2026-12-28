@@ -1,6 +1,6 @@
 ## Getting Started
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+A console-based Number Guessing Game built in Java (with a Python version included) where the computer generates a secret number and guides the player with hints until they guess it or run out of attempts.
 
 ## Folder Structure
 
